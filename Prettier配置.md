@@ -48,7 +48,7 @@
 步骤：
 
 1. 在vscode设置中搜索`emmet.include`
-<img width="1920" height="1078" alt="image" src="https://github.com/user-attachments/assets/fdead492-98cb-4d04-b84e-2316296b9acb" />
+<img alt="image" src="https://github.com/user-attachments/assets/fdead492-98cb-4d04-b84e-2316296b9acb" />
 
 2. 在`Emmet: Include Languages`配置中添加项`editor.formatOnType`:`true`和`editor.formatOnSave`:`true`
 
