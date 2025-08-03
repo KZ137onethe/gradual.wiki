@@ -54,5 +54,4 @@
 <img alt="image" src="https://github.com/user-attachments/assets/773b73c3-cf21-4b1e-8fb8-38750c8a46d6" />
 
 3. 在设置中搜索格式化，在`Editor: Format On Save`开启在保存时格式化文件
-
-   ![image](uploads/0409b10b587f04f915925cf2c91ebe0c/image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/a00777d7-15c5-4f77-94c6-0284e2dde937" />
