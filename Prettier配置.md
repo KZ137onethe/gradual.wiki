@@ -51,8 +51,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/fdead492-98cb-4d04-b84e-2316296b9acb" />
 
 2. 在`Emmet: Include Languages`配置中添加项`editor.formatOnType`:`true`和`editor.formatOnSave`:`true`
-
-   ![image](uploads/b8408b00c4c92c5355bbc3d75f8414f9/image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/773b73c3-cf21-4b1e-8fb8-38750c8a46d6" />
 
 3. 在设置中搜索格式化，在`Editor: Format On Save`开启在保存时格式化文件
 
